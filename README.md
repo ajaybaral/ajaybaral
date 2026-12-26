@@ -6,11 +6,11 @@
 
 ### 🧑‍💻 About Me
 
-My name is **Ajay Baral**, and my journey into programming began with a simple curiosity that has since grown into a deep passion. I am currently pursuing a **Bachelor’s in Computer Engineering** at the **University of Mumbai** with a **CGPA of 9.13**.
+I'm **Ajay Baral**, an **Associate Technical Consultant at Oracle**, working on banking-domain integrations with **Oracle SQL, PL/SQL, Java and Spring Boot**. I graduated in **Computer Engineering** from **Thakur College of Engineering and Technology (University of Mumbai)** with a **CGPA of 9.13**.
 
-I have gained valuable experience as a **Software Development Intern at Purpose Buddy**, where I contributed to automation projects, particularly on CRMs. Additionally, I worked as a **Full Stack Intern at Foofin Innovation**, developing an E-Commerce full-stack website and optimizing API testing workflows.
+Before Oracle, I was a **Full Stack Developer Intern at Medisage**, building healthcare features in Next.js, a **Full Stack Intern at Foofin Innovation** on a MERN e-commerce app, and a **Backend & Automation Intern at Purpose Buddy** working on API automation.
 
-Beyond academics and work, I actively **participate in hackathons and contests** to challenge myself and foster continuous growth. Having solved **250+ Data Structures and Algorithms problems**, I am committed to continuous learning and making a meaningful impact in the tech industry.
+I enjoy backend engineering, have solved **250+ Data Structures and Algorithms problems**, and take part in hackathons and coding contests.
 
 📫 Reach me at: nkmajaybaral@gmail.com
 
@@ -18,11 +18,12 @@ Beyond academics and work, I actively **participate in hackathons and contests**
 
 ### 🛠️ Technical Skills  
 
-- **Languages**: Python, JavaScript, TypeScript, Java, SQL  
-- **Web Development**: React, Tailwind CSS, Bootstrap  
-- **Backend & Databases**: Node.js, Express.js, Spring Boot, MongoDB, Firebase  
-- **Tools**: Git, Postman, GitHub, GitLab, Vercel  
-- **Knowledge**: Data Structures & Algorithms, Networking, Operating Systems, DBMS, OOP  
+- **Languages**: Java, SQL, PL/SQL, JavaScript, TypeScript, Python  
+- **Backend**: Spring Boot, Spring Data JPA, Hibernate, REST APIs, Node.js, Express.js  
+- **Databases**: Oracle Database, MySQL, MongoDB, Firebase  
+- **Testing & Tools**: JUnit 5, Mockito, Cypress, Maven, Git, GitHub/GitLab, Postman, Swagger/OpenAPI, Oracle Data Integrator  
+- **Frontend**: React, Next.js, Tailwind CSS, Bootstrap  
+- **Core CS**: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks  
 
 ---
 
@@ -30,9 +31,9 @@ Beyond academics and work, I actively **participate in hackathons and contests**
 
 | Project Name | Description | Tech Stack | Status | More Info |
 |-------------|-------------|------------|--------|-----------|
-| **Codingpeer** | A platform to help developers find coding partners and collaborate globally. | React, Firebase, Bootstrap | Completed | [Know More](https://docs.google.com/document/d/1zLnrslIAHrNhGUnz19i4geDIjRlwXXubk9R3CR4d7cU/edit?usp=sharing) |
-| **Society Finance Management System** | A full-stack solution for managing society finances with secure authentication and audit-ready reports. | Spring Boot, React, MySQL, JWT | Completed | [Know More]() |
-| **Constitutional AI Chatbot** | AI-powered chatbot using Mistral-7B for intelligent conversations and article-based queries. | React, Node.js, MongoDB, Firebase | Completed | [Know More]() |
+| **NPA Classification & Provisioning Engine** | Banking risk service: classifies loans (SMA, Substandard, Doubtful, Loss) under RBI-style rules, calculates provisions and reports Gross/Net NPA. | Java 21, Spring Boot, JPA, JDBC, Flyway, Oracle | Completed | [GitHub](https://github.com/ajaybaral/npa-engine) |
+| **Society Finance Management System** | A full-stack solution for managing society finances with secure authentication and audit-ready reports. | Spring Boot, React, MySQL, JWT | Completed | [GitHub](https://github.com/ajaybaral/Society_finance-spring_boot-) |
+| **Constitutional AI Chatbot** | AI-powered chatbot using Mistral-7B for intelligent conversations and article-based queries. | React, Node.js, MongoDB, Firebase | Completed | [GitHub](https://github.com/ajaybaral/Constitutional_Chatbot) |
 
 ---
 
